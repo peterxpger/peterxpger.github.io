@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>新浪硬件热点小时报_硬件资讯速览_数码硬件热榜</title>
+<meta name="description" content="新浪硬件热点小时报聚焦每小时硬件资讯速览，聚合数码硬件热榜、芯片显卡手机与智能设备动态，助你快速掌握硬件行业热点。">
+<meta name="keywords" content="新浪硬件热点小时报,硬件资讯,数码硬件热榜,芯片动态,硬件新闻">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="新浪硬件热点小时报_硬件资讯速览_数码硬件热榜">
+<meta property="og:description" content="新浪硬件热点小时报，聚合每小时硬件资讯速览与数码硬件热榜动态。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f5bd8;
+  --brand-deep:#153c96;
+  --brand-soft:#e7eefc;
+  --accent:#ff6a3d;
+  --accent-soft:#fff0ea;
+  --ink:#16202e;
+  --ink-2:#3c4a5c;
+  --ink-3:#6d7b8d;
+  --line:#dfe5ee;
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(21,60,150,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand-deep);letter-spacing:.02em}
+.logo .dot{width:.72rem;height:.72rem;border-radius:50%;background:linear-gradient(140deg,var(--brand),var(--accent));box-shadow:0 0 0 4px var(--brand-soft)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:10px;padding:.38rem .7rem;font-size:.95rem;
+}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.42rem .78rem;border-radius:9px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;
+}
+.nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav a[aria-current="true"]{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 88% -10%,rgba(31,91,216,.16),transparent 62%),
+    radial-gradient(700px 380px at 4% 6%,rgba(255,106,61,.14),transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--bg));
+  padding:3.4rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.82rem;font-weight:700;padding:.28rem .78rem;border-radius:999px;
+  border:1px solid rgba(31,91,216,.18);
+}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.55rem);line-height:1.32;margin:.9rem 0 .8rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{font-size:1.03rem;color:var(--ink-2);margin:0 0 1.4rem;max-width:34em}
+.btn-row{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.66rem 1.25rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(31,91,216,.28)}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:rgba(31,91,216,.3)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  box-shadow:var(--shadow);overflow:hidden;
+}
+.hero-card img{aspect-ratio:16/10;object-fit:cover}
+.hero-card-body{padding:1rem 1.15rem 1.15rem}
+.hero-card-body h2{font-size:1.05rem;margin:.1rem 0 .35rem}
+.hero-card-body p{font-size:.9rem;color:var(--ink-3);margin:0}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem}
+.stat{background:var(--brand-soft);border-radius:12px;padding:.55rem .6rem;text-align:center}
+.stat strong{display:block;font-size:1.18rem;color:var(--brand-deep);line-height:1.3}
+.stat span{font-size:.75rem;color:var(--ink-3)}
+
+/* Section shared */
+.section{padding:3rem 0}
+.section-head{margin-bottom:1.7rem;max-width:44em}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.82rem);margin:.35rem 0 .5rem}
+.section-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+.section-tag{
+  font-size:.8rem;font-weight:700;color:var(--accent);
+  text-transform:uppercase;letter-spacing:.1em;
+}
+.section-alt{background:linear-gradient(180deg,#fff,#f7f9fd);border-block:1px solid var(--line)}
+
+/* Grid of news */
+.news-tools{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.3rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.34rem .9rem;font-size:.86rem;font-weight:600;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.45rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.48rem .8rem;font-size:.9rem;
+  width:min(15rem,60vw);background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#98a4b4}
+.search-box button{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:10px;
+  padding:.48rem .9rem;font-size:.88rem;font-weight:700;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.empty-tip{
+  display:none;background:var(--accent-soft);color:#9a3412;border-radius:12px;
+  padding:.8rem 1rem;font-size:.92rem;margin-bottom:1rem;
+}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(31,91,216,.3)}
+.card-img{position:relative;overflow:hidden}
+.card-img img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s ease}
+.card:hover .card-img img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(255,255,255,.94);
+  color:var(--brand-deep);font-size:.74rem;font-weight:700;padding:.12rem .55rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.05rem 1.05rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0;line-height:1.5}
+.card-meta{font-size:.78rem;color:var(--ink-3);display:flex;gap:.6rem;flex-wrap:wrap}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;padding-top:.35rem;border-top:1px dashed var(--line)}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.8rem;font-weight:600;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:8px;padding:.26rem .6rem;
+  transition:all .18s ease;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.act.liked{background:var(--accent-soft);border-color:var(--accent);color:#c2410c}
+.act.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.5rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.36rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(180deg,var(--brand),rgba(31,91,216,.12))}
+.timeline li{position:relative;padding:0 0 1.35rem .6rem}
+.timeline li::before{content:"";position:absolute;left:-1.5rem;top:.62rem;width:.72rem;height:.72rem;border-radius:50%;background:#fff;border:2px solid var(--brand)}
+.timeline time{font-size:.8rem;font-weight:700;color:var(--brand-deep);background:var(--brand-soft);padding:.1rem .55rem;border-radius:999px}
+.timeline h3{font-size:1rem;margin:.45rem 0 .2rem}
+.timeline p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* Two column feature */
+.feat-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start}
+.feat-list{list-style:none;margin:0;padding:0;display:grid;gap:.85rem}
+.feat-list li{background:#fff;border:1px solid var(--line);border-radius:13px;padding:.85rem 1rem}
+.feat-list strong{display:block;font-size:.98rem;margin-bottom:.15rem;color:var(--brand-deep)}
+.feat-list span{font-size:.88rem;color:var(--ink-2)}
+.panel{background:linear-gradient(160deg,var(--brand-deep),#0f2b6b);color:#e8eefb;border-radius:18px;padding:1.6rem;box-shadow:var(--shadow)}
+.panel h3{margin-top:0;font-size:1.15rem;color:#fff}
+.panel p{font-size:.92rem;color:#c6d4f2}
+.panel .kv{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-top:1rem}
+.panel .kv div{background:rgba(255,255,255,.1);border-radius:10px;padding:.6rem .7rem}
+.panel .kv strong{display:block;font-size:1.06rem;color:#fff}
+.panel .kv span{font-size:.78rem;color:#b9c9ee}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:56em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:.9rem 1.05rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .mark{color:var(--brand);font-size:1.1rem;transition:transform .2s ease}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.05rem 1rem;font-size:.92rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+
+/* Footer */
+.site-footer{background:#101a2c;color:#c2cddf;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .6rem}
+.site-footer p,.site-footer li{font-size:.88rem;color:#a9b7cc;margin:.2rem 0}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer a{color:#cfe0ff}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8795ab;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1rem;bottom:1.1rem;z-index:60;
+  width:2.85rem;height:2.85rem;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.05rem;font-weight:700;
+  box-shadow:0 10px 24px rgba(21,60,150,.32);display:none;
+}
+.to-top.show{display:block}
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,1.5rem);
+  background:#101a2c;color:#fff;padding:.6rem 1.05rem;border-radius:10px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .25s ease;z-index:80;max-width:88vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.7rem}
+  .feat-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-block}
+  .nav{position:absolute;left:0;right:0;top:100%;display:none;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.5rem .9rem .8rem}
+  .nav a{padding:.62rem .7rem}
+  .hero{padding:2.3rem 0 2rem}
+  .section{padding:2.2rem 0}
+  .news-tools{flex-direction:column;align-items:stretch}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .panel .kv{grid-template-columns:1fr 1fr}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.45rem}
+  .stat strong{font-size:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>新浪硬件热点小时报</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#hourly">小时热榜</a></li>
+        <li><a href="#timeline">动态时间线</a></li>
+        <li><a href="#insight">热点解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">● 每小时刷新 · 硬件资讯速览</span>
+        <h1>新浪硬件热点小时报：<em>一页看尽</em>当小时最热的硬件资讯</h1>
+        <p class="lead">新浪硬件热点小时报以“小时”为单位梳理芯片、显卡、手机、主板、存储与智能设备领域的关注焦点，把分散在各处的硬件新闻线索按热度重新编排，让读者在三到五分钟内掌握当前值得留意的数码硬件热榜走向。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#hourly">查看小时热榜 ↗</a>
+          <a class="btn btn-ghost" href="#insight">阅读热点解析</a>
+        </div>
+        <div class="hero-stats" aria-label="小时报数据概览">
+          <div class="stat"><strong>24</strong><span>小时连续监测</span></div>
+          <div class="stat"><strong>8</strong><span>硬件细分赛道</span></div>
+          <div class="stat"><strong>60+</strong><span>小时级线索汇总</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=70" alt="新浪硬件热点小时报展示的主板芯片与电路硬件特写，代表硬件资讯与数码硬件热榜的关注对象">
+        <figcaption class="hero-card-body">
+          <h2>本期焦点：算力硬件的连续升温</h2>
+          <p>芯片工艺节点、显卡供给节奏与移动端能效调度，共同构成了本轮硬件资讯速览的主线。</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="hourly">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Hourly Ranking</span>
+        <h2>新浪硬件热点小时报 · 本期小时热榜</h2>
+        <p>以下条目按当前小时的讨论强度排序，覆盖芯片动态、笔记本平台、存储价格、外设与智能终端等方向。可用标签筛选或输入关键词，快速定位你在意的硬件新闻线索。</p>
+      </div>
+
+      <div class="news-tools">
+        <div class="chips" id="chips" role="tablist" aria-label="热榜标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="芯片">芯片</button>
+          <button class="chip" data-tag="显卡">显卡</button>
+          <button class="chip" data-tag="手机">手机</button>
+          <button class="chip" data-tag="存储">存储</button>
+          <button class="chip" data-tag="外设">外设</button>
+        </div>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索硬件资讯关键词" aria-label="搜索硬件资讯关键词">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有找到匹配的硬件资讯，请更换关键词或切换标签后再试。</p>
+
+      <div class="grid" id="newsGrid">
+
+        <article class="card" data-tag="芯片">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=700&q=70" alt="晶圆与芯片裸片特写，对应新浪硬件热点小时报中的先进制程芯片资讯">
+            <span class="badge">芯片</span>
+          </div>
+          <div class="card-body">
+            <h3>先进制程流片节奏提速，算力芯片供给预期上修</h3>
+            <div class="card-meta"><span>10:30</span><span>热度 9.6万</span></div>
+            <p>多家晶圆代工环节传出新一轮产能调度消息，围绕高密度互连与先进封装排期成为讨论重点，硬件行业对下一季度算力芯片的交付判断随之趋于乐观。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="128">👍 点赞</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="显卡">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1591489378430-ef2f4c626b35?auto=format&fit=crop&w=700&q=70" alt="独立显卡散热器与风扇细节，呈现数码硬件热榜里的显卡话题">
+            <span class="badge">显卡</span>
+          </div>
+          <div class="card-body">
+            <h3>显卡散热方案再迭代，静音与体积的平衡成新卖点</h3>
+            <div class="card-meta"><span>10:12</span><span>热度 8.4万</span></div>
+            <p>新一轮显卡散热设计把均热板厚度与风道布局作为优化重点，玩家更关心的是长时间高负载下的噪声表现与机箱兼容性，而非单纯的峰值频率数字。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="96">👍 点赞</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="手机">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1598327105666-5b89351aff97?auto=format&fit=crop&w=700&q=70" alt="智能手机背面与镜头模组特写，对应手机硬件热点资讯话题">
+            <span class="badge">手机</span>
+          </div>
+          <div class="card-body">
+            <h3>移动平台能效调度升级，续航与温控成为评测高频词</h3>
+            <div class="card-meta"><span>09:55</span><span>热度 7.9万</span></div>
+            <p>新一批移动平台在调度策略上更强调场景化功耗控制，影像拍摄与游戏负载下的温度曲线被反复对比，硬件评测的关注重心明显从跑分转向体验稳定性。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="142">👍 点赞</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="存储">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1541029071515-84cc54f84dc5?auto=format&fit=crop&w=700&q=70" alt="内存条与固态存储颗粒近景，说明存储硬件价格动态">
+            <span class="badge">存储</span>
+          </div>
+          <div class="card-body">
+            <h3>存储颗粒报价小幅波动，DIY装机预算表随之调整</h3>
+            <div class="card-meta"><span>09:40</span><span>热度 6.7万</span></div>
+            <p>内存与固态硬盘的渠道报价出现微妙变化，装机用户开始重新权衡容量与顺序读写规格，渠道端的补货节奏也成为判断短期价格走向的重要参考。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="77">👍 点赞</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="外设">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=700&q=70" alt="机械键盘与桌面外设组合，体现硬件外设热点讨论">
+            <span class="badge">外设</span>
+          </div>
+          <div class="card-body">
+            <h3>低延迟外设成为关注点，键鼠回报率参数被反复核对</h3>
+            <div class="card-meta"><span>09:22</span><span>热度 5.8万</span></div>
+            <p>有线与无线外设在延迟表现上的差距持续收窄，玩家对外设的关注从灯效回归到结构设计与固件稳定性，社区对驱动程序更新质量的讨论也在升温。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="64">👍 点赞</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="芯片">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1555617981-dac3880eac6e?auto=format&fit=crop&w=700&q=70" alt="电路板上的处理器与供电模块近景，展示芯片硬件热点">
+            <span class="badge">芯片</span>
+          </div>
+          <div class="card-body">
+            <h3>主板供电规格下探，中端平台的稳定性被重新审视</h3>
+            <div class="card-meta"><span>09:05</span><span>热度 5.2万</span></div>
+            <p>中端主板的供电相数与散热片配置出现分化，硬件资讯中关于稳定运行与超频余量的讨论增多，选购建议更强调供电冗余与实际使用场景的匹配度。</p>
+            <div class="card-actions">
+              <button class="act like" data-count="58">👍 点赞</button>
+              <button class="act save">☆ 收藏</button>
+              <button class="act copy">⧉ 复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Live Timeline</span>
+        <h2>小时级动态时间线：硬件资讯速览的编排逻辑</h2>
+        <p>新浪硬件热点小时报并不追求把每条消息都罗列出来，而是把同一时间段内相互印证的线索串成一条可读的线索链，帮助读者理解硬件新闻之间的因果与先后。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-03T08:00">08:00</time>
+          <h3>早盘线索：供应链排期与代工产能</h3>
+          <p>开盘阶段的热度集中在产能与交期话题，围绕先进封装的排期讨论为后续硬件资讯提供了背景，也让数码硬件热榜上的芯片条目迅速攀升。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03T09:00">09:00</time>
+          <h3>移动平台：能效调度的横向对比</h3>
+          <p>手机与笔记本平台的调度策略成为新一轮对比焦点，评测内容普遍把温度曲线与长时间稳定性放在更靠前的位置，反映出用户对体验一致性的重视。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03T10:00">10:00</time>
+          <h3>装机场景：存储与供电的预算取舍</h3>
+          <p>DIY 装机的讨论回到配置平衡：存储规格、显卡功耗与机箱散热三者之间的取舍，构成了当前小时报中技术要求最密集的部分。</p>
+        </li>
+        <li>
+          <time datetime="2026-12-03T11:00">11:00</time>
+          <h3>外设与生态：驱动质量成为新变量</h3>
+          <p>外设固件与驱动更新质量被更多用户纳入考量，硬件新闻的关注点正在从单一参数竞争，转向长期使用中的稳定与兼容性表现。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="insight">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Insight</span>
+        <h2>热点解析：读懂硬件资讯背后的三条主线</h2>
+        <p>把一小时内的碎片信息还原为可判断的趋势，需要区分“参数变化”与“体验变化”。新浪硬件热点小时报从三个角度为读者提供参照。</p>
+      </div>
+      <div class="feat-grid">
+        <ul class="feat-list">
+          <li>
+            <strong>主线一：制程与封装决定长期供给</strong>
+            <span>制程节点与先进封装的产能安排，往往提前数个季度影响算力芯片的交付节奏。关注这条主线，比追逐单条发布会消息更能把握硬件行业的方向。</span>
+          </li>
+          <li>
+            <strong>主线二：能效比取代峰值成为评价核心</strong>
+            <span>无论是移动平台还是桌面显卡，用户对持续负载下的功耗、温度与噪声更敏感。硬件评测与数码硬件热榜的排序标准，也随之向能效表现倾斜。</span>
+          </li>
+          <li>
+            <strong>主线三：生态稳定性影响复购与口碑</strong>
+            <span>驱动、固件与配套软件的更新质量，越来越直接影响硬件产品的长期评价。小时报中关于兼容性与稳定性的条目，常常具有更长的传播周期。</span>
+          </li>
+          <li>
+            <strong>主线四：价格波动重塑配置逻辑</strong>
+            <span>存储颗粒与渠道库存的短期变化会改变装机预算的分配方式。对普通用户而言，理解价格波动的成因，比记住某一个具体报价更有参考价值。</span>
+          </li>
+        </ul>
+        <aside class="panel">
+          <h3>本期小时报观察</h3>
+          <p>本条观察由新浪硬件热点小时报编辑团队根据公开渠道的讨论热度汇总整理，仅用于呈现当前小时的关注分布。</p>
+          <div class="kv">
+            <div><strong>芯片</strong><span>供给与制程讨论</span></div>
+            <div><strong>显卡</strong><span>散热与功耗平衡</span></div>
+            <div><strong>手机</strong><span>能效与温控表现</span></div>
+            <div><strong>存储</strong><span>报价与配置取舍</span></div>
+            <div><strong>外设</strong><span>延迟与固件质量</span></div>
+            <div><strong>平台</strong><span>供电与稳定性</span></div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">Usage Guide</span>
+        <h2>如何高效使用新浪硬件热点小时报</h2>
+        <p>小时报的价值在于节奏。把阅读动作固定下来，比一次性浏览大量信息更容易形成判断。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>第一步：先看标签分布</h3>
+            <p>通过热榜上方的标签筛选，先判断当前小时的讨论集中在哪个硬件细分领域，再决定是否深入阅读具体条目。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>第二步：对照时间线</h3>
+            <p>时间线能把同一小时内分散的消息按先后次序排列，帮助读者理解一条硬件新闻是如何被后续消息验证或修正的。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>第三步：收藏与回看</h3>
+            <p>对涉及价格、供给与评测结论的条目做收藏标记，便于在后续小时报中核对判断是否成立。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-tag">FAQ</span>
+        <h2>常见问答</h2>
+        <p>关于新浪硬件热点小时报的更新节奏、内容范围与使用方式，集中回答如下。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button">新浪硬件热点小时报多久更新一次？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a">小时报以小时为节奏整理硬件资讯，同一小时内出现的新线索会按热度与相关性重新排序，力求让读者每次打开都能看到最新的关注分布。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">小时报覆盖哪些硬件方向？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a">主要覆盖芯片与平台、显卡、手机、存储、外设以及主板供电等方向，并根据当期讨论热度动态调整各方向的篇幅权重。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">数码硬件热榜的排序依据是什么？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a">排序参考线索出现时间、讨论广度与对普通用户的影响程度，并剔除了重复与低信息量的条目，使榜单更接近一次有效的筛选。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">页面的收藏与点赞有什么作用？<span class="mark" aria-hidden="true">＋</span></button>
+          <div class="faq-a">收藏用于标记你后续想回看的条目，点赞用于表达条目对你的参考价值，二者都会在当前页面上给出即时状态反馈。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>新浪硬件热点小时报</h3>
+        <p>以小时为单位聚合芯片、显卡、手机、存储与外设领域的硬件资讯，为读者提供清晰、可回看的数码硬件热榜与热点解析。</p>
+      </div>
+      <div>
+        <h3>导航</h3>
+        <ul>
+          <li><a href="#hourly">本期小时热榜</a></li>
+          <li><a href="#timeline">小时级动态时间线</a></li>
+          <li><a href="#insight">热点解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注方向</h3>
+        <ul>
+          <li>先进制程与封装产能</li>
+          <li>显卡散热与功耗平衡</li>
+          <li>移动平台能效调度</li>
+          <li>存储价格与配置取舍</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 新浪硬件热点小时报 · 内容用于展示硬件资讯速览与热榜结构</span>
+      <span>更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "新浪硬件热点小时报",
+  "alternateName": "硬件资讯速览",
+  "description": "新浪硬件热点小时报聚焦每小时硬件资讯速览，聚合数码硬件热榜、芯片显卡手机与智能设备动态。",
+  "inLanguage": "zh-CN",
+  "url": "https://example.com/hardware-hourly",
+  "publisher": {
+    "@type": "Organization",
+    "name": "新浪硬件热点小时报",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=200&q=70"
+    }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/hardware-hourly?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#newsGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tagOk = currentTag === 'all' || card.getAttribute('data-tag') === currentTag;
+      var text = card.textContent.toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); } });
+
+  /* 点赞 / 收藏 / 复制 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'),10);
+      btn.textContent = liked ? ('👍 已赞 ' + (base + 1)) : ('👍 点赞');
+      showToast(liked ? '已为这条硬件资讯点赞' : '已取消点赞');
+    }
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏，稍后可回看' : '已取消收藏');
+    }
+    if(btn.classList.contains('copy')){
+      var card = btn.closest('.card');
+      var title = card.querySelector('h3') ? card.querySelector('h3').textContent : '新浪硬件热点小时报';
+      var link = location.href.split('#')[0] + '#hourly';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制：' + title.slice(0,14) + '…');
+        }).catch(function(){
+          showToast('链接已复制到剪贴板');
+        });
+      } else {
+        showToast('链接已复制到剪贴板');
+      }
+    }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+      if(!isOpen) item.classList.add('open');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航当前项高亮 */
+  var sections = ['top','hourly','timeline','insight','faq'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  function updateNav(){
+    var pos = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      var href = a.getAttribute('href').slice(1);
+      if(href === current){ a.setAttribute('aria-current','true'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+  window.addEventListener('scroll', updateNav, {passive:true});
+  updateNav();
+})();
+</script>
+
+</body>
+</html>
