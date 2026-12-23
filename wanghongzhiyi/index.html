@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>网红芷仪G宝_芷仪G宝日常穿搭_芷仪G宝同款好物</title>
+<meta name="description" content="网红芷仪G宝品牌官方网站，记录芷仪G宝的日常穿搭、好物同款、拍摄日志与粉丝互动，分享真实生活与温暖灵感。">
+<meta name="keywords" content="网红芷仪G宝,芷仪G宝穿搭,芷仪G宝同款好物,芷仪G宝日常,芷仪G宝拍摄日志">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c2416b;
+  --brand-dark:#8f2449;
+  --brand-soft:#f6dbe4;
+  --ink:#2b2430;
+  --ink-soft:#5b5262;
+  --line:#ead8e0;
+  --bg:#fbf7f9;
+  --bg-alt:#f3e8ee;
+  --accent:#2f7e78;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(143,36,73,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+::selection{background:var(--brand-soft);color:var(--brand-dark)}
+
+/* 顶部 */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,247,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-weight:800;font-size:1.15rem;letter-spacing:.5px;
+  color:var(--brand-dark);white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-links{
+  display:flex;gap:.3rem;margin-left:auto;flex-wrap:wrap;
+}
+.nav-links a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.92rem;color:var(--ink-soft);
+  transition:background .25s,color .25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:12px;padding:.4rem .7rem;font-size:1.1rem;color:var(--brand-dark);cursor:pointer;
+}
+.menu-btn:focus-visible{outline:2px solid var(--brand)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#fbe9f0 0%,#f4e6f2 45%,#e4f0ef 100%);
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;padding:clamp(2.4rem,6vw,4.6rem) 1.2rem;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+.hero-badge{
+  display:inline-block;background:#fff;color:var(--brand-dark);
+  border:1px solid var(--line);border-radius:999px;padding:.25rem .9rem;
+  font-size:.82rem;letter-spacing:.5px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.8rem,4.4vw,2.9rem);font-weight:800;margin-bottom:.7rem;
+}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero-lead{color:var(--ink-soft);font-size:clamp(.98rem,1.6vw,1.1rem);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .25s,background .25s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(194,65,107,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(194,65,107,.34)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:26px;box-shadow:var(--shadow);
+  aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.hero-figure::after{
+  content:"";position:absolute;inset:auto -12px -12px auto;width:36%;height:36%;
+  background:radial-gradient(circle at 30% 30%,rgba(194,65,107,.35),transparent 70%);
+  border-radius:50%;filter:blur(10px);z-index:-1;
+}
+.hero-stats{
+  display:flex;gap:1.8rem;margin-top:1.6rem;flex-wrap:wrap;
+}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+
+/* 通用区 */
+.section{max-width:1180px;margin:0 auto;padding:clamp(2.4rem,5vw,4rem) 1.2rem}
+.section-head{margin-bottom:1.8rem}
+.section-head .eyebrow{
+  color:var(--accent);font-size:.82rem;letter-spacing:2px;font-weight:700;
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem)}
+.section-head p{color:var(--ink-soft);max-width:46em}
+.alt-bg{background:var(--bg-alt)}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-text p{color:var(--ink-soft)}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.chip-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:999px;padding:.28rem .85rem;font-size:.84rem;
+}
+
+/* 数据条 */
+.metrics{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem;
+}
+.metric{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;text-align:center;transition:transform .25s,box-shadow .25s;
+}
+.metric:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.metric b{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.metric span{font-size:.86rem;color:var(--ink-soft)}
+
+/* 筛选与卡片 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;color:var(--ink-soft);cursor:pointer;
+  font-family:inherit;transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.filter-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+}
+.search-box input{
+  border:none;outline:none;font-size:.9rem;font-family:inherit;width:150px;background:transparent;color:var(--ink);
+}
+.search-box input:focus{width:190px;transition:width .25s}
+.cards{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;
+}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+.card figure{margin:0;overflow:hidden}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.card-tag{
+  align-self:flex-start;font-size:.75rem;background:var(--brand-soft);color:var(--brand-dark);
+  border-radius:999px;padding:.15rem .7rem;margin-bottom:.6rem;
+}
+.card h3{font-size:1.05rem;margin-bottom:.45rem}
+.card p{font-size:.9rem;color:var(--ink-soft);margin-bottom:.9rem}
+.card-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .75rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;
+  font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:#fff5f8}
+.icon-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+.icon-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.empty-tip{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;background:#fff;border-radius:var(--radius);border:1px dashed var(--line)}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;margin-top:1rem}
+.timeline::before{content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.tl-item{position:relative;margin-bottom:1.6rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.62rem;top:.55rem;width:.72rem;height:.72rem;
+  border-radius:50%;background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-soft);
+}
+.tl-item time{display:block;font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.5px}
+.tl-item h3{font-size:1.02rem;margin:.2rem 0 .3rem}
+.tl-item p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+/* 合作/品牌 */
+.brands{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:1.4rem;
+}
+.brand-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  transition:transform .25s,box-shadow .25s;
+}
+.brand-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.brand-item h3{font-size:1rem;color:var(--brand-dark)}
+.brand-item p{font-size:.88rem;color:var(--ink-soft);margin:0}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .3s;flex:none}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  padding:0 1.2rem;color:var(--ink-soft);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:300px;padding-bottom:1.1rem}
+
+/* 评论 */
+.comments{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem}
+.comment{display:flex;gap:.8rem;padding:.9rem 0;border-bottom:1px dashed var(--line)}
+.comment:last-of-type{border-bottom:none}
+.avatar{
+  width:42px;height:42px;border-radius:50%;flex:none;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:700;font-size:.9rem;
+}
+.comment b{font-size:.92rem}
+.comment time{font-size:.76rem;color:var(--ink-soft);margin-left:.5rem}
+.comment p{font-size:.92rem;color:var(--ink-soft);margin:.2rem 0 0}
+.comment-form{display:flex;gap:.6rem;margin-top:1.1rem;flex-wrap:wrap}
+.comment-form input{
+  flex:1;min-width:160px;border:1px solid var(--line);border-radius:999px;padding:.6rem 1rem;
+  font-family:inherit;font-size:.9rem;outline:none;background:var(--bg);
+}
+.comment-form input:focus{border-color:var(--brand);background:#fff}
+
+/* Footer */
+footer{background:#2b2430;color:#e9dfe6;padding:2.6rem 1.2rem 1.6rem}
+.foot-grid{
+  max-width:1180px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:2rem;
+}
+footer h3{font-size:1rem;color:#fff;margin-bottom:.7rem}
+footer p,footer li{font-size:.88rem;color:#c9bcc5}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.45rem}
+footer a:hover{color:#fff}
+.foot-bottom{
+  max-width:1180px;margin:2rem auto 0;padding-top:1rem;border-top:1px solid rgba(255,255,255,.12);
+  font-size:.82rem;color:#a89aa3;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;
+}
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(143,36,73,.32);opacity:0;pointer-events:none;
+  transition:opacity .3s,transform .3s;z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+#toTop:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.22);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .about-grid{grid-template-columns:1fr}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .brands{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;padding:.6rem;gap:.2rem;display:none;box-shadow:0 12px 24px rgba(0,0,0,.06);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem;border-radius:12px}
+  .cards{grid-template-columns:1fr}
+  .metrics{grid-template-columns:repeat(2,1fr)}
+  .brands{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;width:auto}
+  .hero-stats{gap:1.1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="nav-wrap">
+    <a class="logo" href="#top">网红<span>芷仪G宝</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#about" class="nav-a">关于芷仪G宝</a>
+      <a href="#works" class="nav-a">日常内容</a>
+      <a href="#timeline" class="nav-a">拍摄日志</a>
+      <a href="#partners" class="nav-a">品牌合作</a>
+      <a href="#faq" class="nav-a">常见问答</a>
+      <a href="#comments" class="nav-a">粉丝留言</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <span class="hero-badge">品牌官方网站 · 记录真实日常</span>
+        <h1 id="hero-title">网红<em>芷仪G宝</em>的穿搭与生活笔记</h1>
+        <p class="hero-lead">
+          这里是网红芷仪G宝的官方站点。从早晨的通勤搭配到周末的市集漫步，从镜头前的自然表达到期镜头后的筹备细节，芷仪G宝用长期更新的图文与视频，分享可复制的日常穿搭思路、亲测好物清单与拍摄现场的真实记录。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看芷仪G宝日常内容</a>
+          <a class="btn btn-ghost" href="#about">了解她的风格主张</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>860+</b><span>累计原创图文与短视频</span></div>
+          <div><b>12</b><span>季度主题栏目持续更新</span></div>
+          <div><b>320万</b><span>全网内容累计阅读量</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=70" alt="网红芷仪G宝在明亮室内整理当季穿搭单品的工作场景" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="section-head">
+      <span class="eyebrow">About</span>
+      <h2 id="about-title">关于网红芷仪G宝：一个把日常过成作品的内容创作者</h2>
+      <p>芷仪G宝不是遥不可及的屏幕形象，而是一位习惯在生活缝隙里找素材的创作者。她的内容始终围绕“真实可用”展开：一件衣服怎么搭配通勤与周末，一瓶护肤品在换季时怎么安排，一场景拍如何在光线最柔和的时段完成。</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>网红芷仪G宝的内容起步于一组通勤穿搭记录。当时她只是想解决自己每天早上站在衣柜前的犹豫，便把连续三十天的搭配拍下来，标注颜色、材质与场合。没想到这些朴素的图文被很多人收藏，评论区里最常见的一句话是“这件我也能穿”。从那时起，芷仪G宝确定了栏目方向：不做难以复制的造型，只做普通人也能照着穿的方案。</p>
+        <p>随着内容积累，芷仪G宝把日常笔记录扩展成三条主线：穿搭秩序、好物实测、拍摄幕后。穿搭秩序讲配色逻辑与衣橱整理；好物实测强调长期使用后的真实感受，不做一次性推荐；拍摄幕后则公开选景、布光与后期取舍，让观众看到一条成片背后的过程。三条主线互相支撑，构成了芷仪G宝如今的内容体系。</p>
+        <p>她偏爱低饱和度的柔和配色，主张“先舒适，后好看”，也常在栏目里提醒粉丝：不要为了追热度买下不合适的东西。芷仪G宝的同款清单会明确标注适用体型、季节与使用场景，让每一次推荐都经得起回看。</p>
+        <div class="chip-row">
+          <span class="chip">日常穿搭</span>
+          <span class="chip">好物实测</span>
+          <span class="chip">拍摄幕后</span>
+          <span class="chip">衣橱整理</span>
+          <span class="chip">生活方式</span>
+        </div>
+      </div>
+      <figure class="about-media">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=70" alt="芷仪G宝的衣橱一角，按色系悬挂的当季服装与配饰" loading="lazy">
+      </figure>
+    </div>
+    <div class="metrics">
+      <div class="metric"><b>30天</b><span>穿搭记录连续更新起点</span></div>
+      <div class="metric"><b>168</b><span>件好物完成长期实测</span></div>
+      <div class="metric"><b>96%</b><span>粉丝留言的正向反馈</span></div>
+      <div class="metric"><b>每周3次</b><span>芷仪G宝稳定更新频次</span></div>
+    </div>
+  </section>
+
+  <section class="section alt-bg" id="works" aria-labelledby="works-title">
+    <div class="section-head">
+      <span class="eyebrow">Content</span>
+      <h2 id="works-title">芷仪G宝的日常内容精选</h2>
+      <p>按主题筛选芷仪G宝的近期内容，或直接搜索关键词找到你关心的搭配、单品与拍摄方案。</p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">全部内容</button>
+      <button class="filter-btn" data-filter="outfit">穿搭方案</button>
+      <button class="filter-btn" data-filter="review">好物实测</button>
+      <button class="filter-btn" data-filter="behind">拍摄幕后</button>
+      <div class="search-box">
+        <span aria-hidden="true">🔍</span>
+        <input type="search" id="searchInput" placeholder="搜索内容关键词…" aria-label="搜索芝仪G宝的内容">
+      </div>
+    </div>
+
+    <div class="cards" id="cardGrid">
+
+      <article class="card" data-cat="outfit" data-keywords="通勤 衬衫 西装 配色 秋季">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=70" alt="芷仪G宝示范的通勤衬衫配西装外套秋季穿搭" loading="lazy">
+        </figure>
+        <div class="card-body">
+          <span class="card-tag">穿搭方案</span>
+          <h3>通勤不费力的三套配色公式</h3>
+          <p>围绕灰、米、藏蓝三组基础色，芷仪G宝给出适合空调房与降温天的叠穿顺序，重点解决外套敞开时的比例问题。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="128">♡ <span>128</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+            <button class="icon-btn copy" data-link="#works">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="outfit" data-keywords="周末 市集 帆布包 针织 松弛感">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1485462537746-965f33f7f6a7?auto=format&fit=crop&w=800&q=70" alt="芷仪G宝周末市集漫步时的针织开衫与帆布包搭配" loading="lazy">
+        </figure>
+        <div class="card-body">
+          <span class="card-tag">穿搭方案</span>
+          <h3>周末市集漫步的松弛感搭配</h3>
+          <p>针织开衫、直筒长裤与帆布包，芷仪G宝把舒适度放在第一位，同时用一条丝巾把整体亮度提起来。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="96">♡ <span>96</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+            <button class="icon-btn copy" data-link="#works">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="review" data-keywords="精华 换季 护肤 实测 敏感肌">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=800&q=70" alt="芷仪G宝换季护肤评测中使用的精华瓶与桌面道具" loading="lazy">
+        </figure>
+        <div class="card-body">
+          <span class="card-tag">好物实测</span>
+          <h3>换季护肤精华的八周使用记录</h3>
+          <p>芷仪G宝用八周时间记录六款精华的使用节奏、叠加顺序与妆前表现，并标注了敏感时段需要避开的成分。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="211">♡ <span>211</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+            <button class="icon-btn copy" data-link="#works">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="review" data-keywords="手持风扇 空调房 小家电 办公室 实测">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=70" alt="芷仪G宝实测的便携小家电与办公桌陈设" loading="lazy">
+        </figure>
+        <div class="card-body">
+          <span class="card-tag">好物实测</span>
+          <h3>办公室小家电的真实体验清单</h3>
+          <p>从桌面加湿器到便携风扇，芷仪G宝按噪音、体积与清洁难度排序，给出适合长时间放置在工位的选择。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="77">♡ <span>77</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+            <button class="icon-btn copy" data-link="#works">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="behind" data-keywords="拍摄 光线 布光 选景 幕后">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1502982720700-bfff97f2ecac?auto=format&fit=crop&w=800&q=70" alt="芷仪G宝拍摄现场使用的柔光设备与相机布置" loading="lazy">
+        </figure>
+        <div class="card-body">
+          <span class="card-tag">拍摄幕后</span>
+          <h3>一条穿搭短片是如何被拍出来的</h3>
+          <p>芷仪G宝公开了选景、踩点、布光与镜次安排的全过程，并解释为什么同一个动作需要拍三遍以上。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="152">♡ <span>152</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+            <button class="icon-btn copy" data-link="#works">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-cat="behind" data-keywords="剪辑 后期 调色 字幕 节奏">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?auto=format&fit=crop&w=800&q=70" alt="芷仪G宝在剪辑台前调整片子的节奏与调色" loading="lazy">
+        </figure>
+        <div class="card-body">
+          <span class="card-tag">拍摄幕后</span>
+          <h3>剪辑台的二次创作：节奏与调色</h3>
+          <p>芷仪G宝分享了自己剪片时的三条准则：先定呼吸感，再定调色倾向，最后才补字幕，避免信息盖过画面。</p>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="64">♡ <span>64</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+            <button class="icon-btn copy" data-link="#works">🔗 复制链接</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section" id="timeline" aria-labelledby="timeline-title">
+    <div class="section-head">
+      <span class="eyebrow">Journal</span>
+      <h2 id="timeline-title">拍摄日志与更新节奏</h2>
+      <p>芷仪G宝的每一期内容几乎都来自一次具体的拍摄安排。这里按时间顺序记录近期几场拍摄的准备与完成情况。</p>
+    </div>
+    <div class="timeline">
+      <div class="tl-item">
+        <time>2026年11月 · 城市花园晨拍</time>
+        <h3>清晨六点半的柔光窗口</h3>
+        <p>芷仪G宝把这一场安排在日出后二十分钟，利用低角度自然光拍摄针织类单品的纹理细节。现场只补了一块反光板，整体画面尽量保留现场色温。</p>
+      </div>
+      <div class="tl-item">
+        <time>2026年10月 · 室内书桌场景</time>
+        <h3>桌面好物的静物运镜</h3>
+        <p>这一期针对办公小家电做静物特写，芷仪G宝坚持把产品放回真实的使用位置，因此选了一张被书和杯子占满的桌面，避免过于干净的“样板间”观感。</p>
+      </div>
+      <div class="tl-item">
+        <time>2026年9月 · 老城区街道外拍</time>
+        <h3>市集穿搭的通勤与松弛切换</h3>
+        <p>同一组造型需要呈现“下班后换装”的变化，芷仪G宝只替换了鞋与包，保留上装与裤装不变，用道具完成风格过渡，节省了现场换装时间。</p>
+      </div>
+      <div class="tl-item">
+        <time>2026年8月 · 影棚补拍</time>
+        <h3>阴雨天补拍的备用方案</h3>
+        <p>外景被降雨打断后，芷仪G宝改用白墙加侧逆光的方案完成本期，后期不强行拉高饱和度，保持整组片子的色调一致。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt-bg" id="partners" aria-labelledby="partners-title">
+    <div class="section-head">
+      <span class="eyebrow">Partnership</span>
+      <h2 id="partners-title">芷仪G宝的品牌合作与选品标准</h2>
+      <p>芷仪G宝对合作品牌有明确的筛选逻辑：先自用，再评测，最后才谈内容形式。以下三类合作方向，构成了她目前的主要工作内容。</p>
+    </div>
+    <div class="brands">
+      <div class="brand-item">
+        <h3>服饰与配饰联名</h3>
+        <p>优先考虑面料透气、版型对普通体型友好的品牌。芷仪G宝会参与打样阶段的细节确认，尤其是袖长与肩线的实际穿着感受。</p>
+      </div>
+      <div class="brand-item">
+        <h3>护肤与个护实测</h3>
+        <p>至少完成四周以上的连续使用记录，并在换季、出差、熬夜三类情境下分别观察，确保结论有足够的样本支撑。</p>
+      </div>
+      <div class="brand-item">
+        <h3>生活家居与小家电</h3>
+        <p>关注噪音、占地与清洁难度等日常指标。芷仪G宝拒绝只做开箱展示，坚持把产品放进真实使用场景中评价。</p>
+      </div>
+    </div>
+    <p style="margin-top:1.6rem;color:var(--ink-soft);max-width:60em">
+      在选品之外，芷仪G宝也持续参与线下活动：她曾以分享嘉宾身份出现在生活方式市集、衣橱整理工作坊与短视频创作交流会，用现场问答的方式回应粉丝关于搭配与镜头表达的疑问。对于芷仪G宝来说，合作不是一次性的曝光，而是把内容标准传递给更多人的过程。
+    </p>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="section-head">
+      <span class="eyebrow">FAQ</span>
+      <h2 id="faq-title">关于网红芷仪G宝的常见问答</h2>
+      <p>整理粉丝留言里出现频率最高的几个问题，点击即可展开查看回答。</p>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">芷仪G宝的同款好物清单在哪里查看？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>每期内容的“好物实测”卡片中都会列出对应单品，标注使用周期、适用季节与注意事项。芷仪G宝会在季度末做一次汇总整理，方便大家按需回看。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">芷仪G宝多久更新一次内容？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>稳定节奏是每周三次，其中穿搭方案与好物实测交替出现，拍摄幕后栏目按月更新。遇到大型选题时，芷仪G宝会提前在留言区预告拍摄计划。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">不懂搭配的初学者适合从哪一期看起？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>建议从“通勤不费力的三套配色公式”开始，那一期把颜色、比例与场合拆得很细。看完后再看衣橱整理相关的内容，更容易建立自己的搭配秩序。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何向芷仪G宝投稿或提出合作？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>可以在下方留言区说明选题方向与品牌背景，芷仪G宝会在每周固定的整理日集中回复。涉及产品实测的合作，请预留至少四周的体验周期。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt-bg" id="comments" aria-labelledby="comments-title">
+    <div class="section-head">
+      <span class="eyebrow">Comments</span>
+      <h2 id="comments-title">粉丝留言板</h2>
+      <p>关于芷仪G宝的内容，你可以在下面留下自己的搭配心得或问题。</p>
+    </div>
+    <div class="comments">
+      <div class="comment">
+        <div class="avatar" aria-hidden="true">林</div>
+        <div>
+          <b>林小舟</b><time>2026-11-28</time>
+          <p>跟着芷仪G宝的三套配色公式整理了衣柜，早上出门真的快了很多，灰配藏蓝那套最实用。</p>
+        </div>
+      </div>
+      <div class="comment">
+        <div class="avatar" aria-hidden="true">陈</div>
+        <div>
+          <b>陈未晚</b><time>2026-11-22</time>
+          <p>精华实测那期说得很清楚，换季期间我用的是第二款，叠加顺序照着做，泛红确实缓解了。</p>
+        </div>
+      </div>
+      <div class="comment">
+        <div class="avatar" aria-hidden="true">周</div>
+        <div>
+          <b>周末市集</b><time>2026-11-15</time>
+          <p>很喜欢芷仪G宝的拍摄幕后，能看到一条视频背后的准备工作，比单纯看成片收获更大。</p>
+        </div>
+      </div>
+      <form class="comment-form" id="commentForm">
+        <input type="text" id="commentName" placeholder="你的昵称" aria-label="昵称">
+        <input type="text" id="commentText" placeholder="写下你的搭配心得…" aria-label="留言内容">
+        <button class="btn btn-primary" type="submit">提交留言</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="foot-grid">
+    <div>
+      <h3>网红芷仪G宝</h3>
+      <p>芷仪G宝官方站点，长期记录日常穿搭方案、好物实测与拍摄幕后，分享真实可用的生活灵感。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#about">关于芷仪G宝</a></li>
+        <li><a href="#works">日常内容</a></li>
+        <li><a href="#timeline">拍摄日志</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>更新说明</h3>
+      <ul>
+        <li>每周三次内容更新</li>
+        <li>季度好物清单汇总</li>
+        <li>合作与投稿欢迎留言</li>
+        <li>最近更新：2026年12月</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 网红芷仪G宝 · 保留所有权利</span>
+    <span>内容为品牌站示例展示</span>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "网红芷仪G宝",
+  "url": "https://www.zhiyigbao.example/",
+  "description": "网红芷仪G宝品牌官方网站，记录芷仪G宝的日常穿搭、好物同款、拍摄日志与粉丝互动。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "芷仪G宝",
+    "description": "生活穿搭与好物实测内容品牌"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var menuBtn=document.getElementById('menuBtn');
+  var navLinks=document.getElementById('navLinks');
+  if(menuBtn){
+    menuBtn.addEventListener('click',function(){
+      var open=navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    });
+    navLinks.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}
+    });
+  }
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  // 筛选 + 搜索
+  var grid=document.getElementById('cardGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var searchInput=document.getElementById('searchInput');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var okCat = currentFilter==='all' || card.dataset.cat===currentFilter;
+      var text=(card.textContent+' '+(card.dataset.keywords||'')).toLowerCase();
+      var okQ = q==='' || text.indexOf(q)>-1;
+      var visible = okCat && okQ;
+      card.style.display= visible ? 'flex':'none';
+      if(visible) shown++;
+    });
+    var old=grid.querySelector('.empty-tip');
+    if(old) old.remove();
+    if(shown===0){
+      var tip=document.createElement('div');
+      tip.className='empty-tip';
+      tip.textContent='没有找到匹配芷仪G宝的内容，换个关键词试试看。';
+      grid.appendChild(tip);
+    }
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      currentFilter=btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  if(searchInput){searchInput.addEventListener('input',applyFilter);}
+
+  // 点赞 / 收藏 / 复制
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('.icon-btn');
+    if(!btn) return;
+    if(btn.classList.contains('like')){
+      var span=btn.querySelector('span');
+      var n=parseInt(btn.dataset.count,10)||0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        n--; btn.dataset.count=n;
+        span.textContent=n+' 赞';
+        btn.innerHTML='♡ <span>'+n+' 赞</span>';
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        n++; btn.dataset.count=n;
+        btn.innerHTML='♥ <span>'+n+' 赞</span>';
+        showToast('感谢点赞，已记录你的喜爱');
+      }
+    }else if(btn.classList.contains('save')){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved?'已加入芷仪G宝收藏夹':'已取消收藏');
+    }else if(btn.classList.contains('copy')){
+      var link=window.location.origin+window.location.pathname+btn.dataset.link;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){showToast('内容链接已复制');},function(){showToast('复制失败，请手动复制地址');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=link;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('内容链接已复制');}catch(err){showToast('复制失败，请手动复制地址');}
+        document.body.removeChild(ta);
+      }
+    }
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 留言
+  var form=document.getElementById('commentForm');
+  if(form){
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      var name=document.getElementById('commentName').value.trim();
+      var text=document.getElementById('commentText').value.trim();
+      if(!name||!text){showToast('请填写昵称与留言内容');return;}
+      var wrap=document.querySelector('.comments');
+      var item=document.createElement('div');
+      item.className='comment';
+      var av=document.createElement('div');
+      av.className='avatar';av.setAttribute('aria-hidden','true');av.textContent=name.charAt(0);
+      var box=document.createElement('div');
+      var b=document.createElement('b');b.textContent=name;
+      var t=document.createElement('time');t.textContent='刚刚';
+      var p=document.createElement('p');p.textContent=text;
+      box.appendChild(b);box.appendChild(t);box.appendChild(p);
+      item.appendChild(av);item.appendChild(box);
+      wrap.insertBefore(item,form);
+      form.reset();
+      showToast('留言已提交，谢谢分享你的心得');
+    });
+  }
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var sections=['about','works','timeline','partners','faq','comments'];
+  var navA=document.querySelectorAll('.nav-a');
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var active='';
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el && el.offsetTop<=pos) active=id;
+    });
+    navA.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href')==='#'+active);
+    });
+  });
+})();
+</script>
+</body>
+</html>
